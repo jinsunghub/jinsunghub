@@ -1,1 +1,0 @@
-"""SafeAlley FastAPI application."""

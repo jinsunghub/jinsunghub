@@ -20,7 +20,7 @@ I build and evaluate AI systems for navigation, search, and video analysis. I’
 
 ## Featured Projects
 
-### 01 · [LAYA](https://github.com/jinsunghub/jinsunghub/tree/main/projects/laya-llm) — Korean route preference extraction
+### 01 · [LAYA](https://github.com/jinsunghub/laya-llm) — Korean route preference extraction
 *LTmetric · SafeAlley model evaluation · Two-person team*
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -66,7 +66,7 @@ I build and evaluate AI systems for navigation, search, and video analysis. I’
 - In one video, two configurations detected the swimmer in **63 of 89 annotated frames**. Only one flagged that swimmer for review. I checked the alert window and found that one tracker had no matching observations there.
 - Retained the baseline after it flagged the swimmer in both drowning clips. It also raised one false alarm across the two normal clips. [Experiment notes](https://github.com/jinsunghub/coastal-drowning-detection/blob/main/docs/experiments.md)
 
-### 05 · [SafeAlley](https://github.com/jinsunghub/jinsunghub/tree/main/projects/safealley) — Explainable walking routes
+### 05 · [SafeAlley](https://github.com/jinsunghub/safealley) — Explainable walking routes
 *LTmetric · Demonstrated at K-Geo Festa 2026*
 
 ![Gemma](https://img.shields.io/badge/Gemma-4863BE?style=flat-square)
@@ -87,7 +87,7 @@ I build and evaluate AI systems for navigation, search, and video analysis. I’
 - Worked on the FastAPI and LangChain backend for a shopping analytics agent with **nine tools** for answering questions about beauty products and their rankings.
 - Combined **semantic product search** in ChromaDB with **historical rank queries** in SQLite so users could find comparable products and check how their rankings changed.
 
-### 07 · [Rocket.Chat AI Assistant](https://github.com/jinsunghub/jinsunghub/tree/main/projects/rocketchat-ai-assistant) — Internal reporting
+### 07 · [Rocket.Chat AI Assistant](https://github.com/jinsunghub/rocketchat-ai-assistant) — Internal reporting
 *LTmetric · Internal prototype and team demo*
 
 ![Rocket.Chat](https://img.shields.io/badge/Rocket.Chat-D32738?style=flat-square&logo=rocketdotchat&logoColor=white)
