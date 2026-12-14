@@ -1,0 +1,22 @@
+{
+  "files": {
+    "checkpoints4.py": "e5f51a73475ac0956db33a08cc87040ba58f761f7f66cc747a6b42eb6be4a731",
+    "common4.py": "a3bfeb9402e61b793dc94cb1da08f5f012fd31b468524ca01a74d519823b603b",
+    "compact_items.py": "9e9e2c1f34069b478add5242b901ee44d9113f2dddbacd9b027e1f90f94c9421",
+    "control4.py": "3ee720d5112548117450238bc14ad1505dc27393a20005aec0e5ad9809f687ab",
+    "cpu_offload.py": "b337f484fbab00e51eb99a00fb85ee1bdce6e0081c91ea01999e6bdf2d861ece",
+    "demo.py": "0d36613644675e942eabc927fcca2283f497c63e216907667e0c5192ddd77ae8",
+    "evaluate4.py": "79560390a9546b983b603f9a17c82cdf359324afb9bb886b5de9263aa107f0ab",
+    "questions.json": "40e079a1a908b59d9237f42541328c27a83112eba3cd1ac65b59a910d27bd98c",
+    "resume_support.py": "c765bd32a1746e1f35183c443ecf692805b4c6bf57bf351bc1df10abead79266",
+    "run_tests.py": "0f8e47ae5d91f0786118fc26fdf207bd0d56dcc7f471ca8b8eefbe0f300c86ed",
+    "runtime_helpers.py": "9b7e8054036ebc95b44c6f944ec3b66ea644afb42dc649509343a2211a7ad93a",
+    "synthetic4.py": "54f4b41efc0aa108b8cb1587c143aa624658f6a5d009c85d5ecf0182b7a67591",
+    "tests/test_compact_items.py": "35fa44916e48c5f111eda12a36b86e55ac527b08b4f040eec0711a007e75fa43",
+    "tests/test_cpu_offload.py": "b182a01df4835cfeb477728af78827d76a8508d23d86a4a9bd09612376bfc13d",
+    "tests/test_resume_support.py": "78d5512d67b620fe31c0d3307cb4f2ee8ee9605fa01a71c1bb94808cd098854f",
+    "tests/test_stage4.py": "ddea37d13fe8453df79842a1308176ecc216643ae5aeeb5d218e310244d7744c",
+    "train4.py": "ca4c89568688488402b8c19887d5957c5d66ffe5e2bc44e622f7909c2bb50f05",
+    "worker4.py": "2963d5e0665db4c602cf504c89b77a31a2a0e118fc09af5aad77f29b8a011903"
+  }
+}

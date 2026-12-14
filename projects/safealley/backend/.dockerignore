@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+.env*
+.local
+*.db*
+*.sqlite*
+__pycache__
+node_modules
+dist
