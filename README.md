@@ -1,81 +1,45 @@
-# Kim Jinsung
+# Jinsung Kim · 김진성
 
-### Applied AI & Systems Engineer
+**AI Engineer** · Language models, retrieval, and computer vision
 
-I build production-oriented AI systems across **on-device inference, retrieval and verification pipelines, backend services, and performance optimization**. My work focuses on turning model capabilities into measurable, reproducible software—from NPU/GPU acceleration to official-data-grounded AI services.
+I build AI features for navigation, search, and video analysis. I design tests around what matters to the user. Did the route avoid the stairs? Did the alert identify the right swimmer?
 
-## Engineering Focus
+## Selected projects
 
-- **Applied AI systems:** RAG, agentic workflows, semantic retrieval, model serving, and evaluation
-- **Systems performance:** CUDA, OpenMP, memory hierarchy analysis, quantization, and on-device inference
-- **Reliable AI delivery:** backend APIs, structured metadata, blind/holdout evaluation, and conservative failure handling
+### 01 · LAYA — Understanding walking directions in Korean
 
-## Selected Work
+“계단은 피하고 밝은 길로 가고 싶어요” asks for a well-lit route without stairs. I trained and evaluated a self-hosted model as a potential replacement for SafeAlley’s external API. A request passed only when **all eight conditions matched**. I tracked missed preferences and unwanted additions separately.
 
-### 01. E.M.Pilot — On-Device AI Email Client
-**Grand Prize, Qualcomm Edge AI Developer Hackathon 2025**
+### 02 · [E.M.Pilot](https://github.com/jinsunghub/e.m.pilot) — On-device email assistant
 
-Privacy-focused desktop email client that runs summarization, reply generation, OCR, attachment analysis, and task extraction on Snapdragon X Elite devices.
+**Grand Prize · Qualcomm × Microsoft Edge AI Developer Hackathon 2025**
 
-- Quantized and optimized Qwen2-7B, YOLOv8, EasyOCR, and Nomic Embed for the Qualcomm NPU
-- Reduced inference latency by approximately **75%**
-- Built the Tauri/React desktop client and integrated Gmail, model, and backend workflows
-- **Stack:** Python, Tauri, React, Vite, Flask, MySQL, Qualcomm QNN SDK, Qualcomm AI Hub
-- **Repository:** [jinsunghub/e.m.pilot](https://github.com/jinsunghub/e.m.pilot)
+As deputy lead of a five-person team, I aligned the desktop app’s data requirements with the Flask API and tested the summarizer’s fallback path. If NPU inference fails, a second model runs on GPU or CPU. If that fails too, the app extracts sentences from the email.
 
----
+### 03 · [FactLens](https://github.com/jinsunghub/AI-News-Fact-Verification-System) — Checking news claims against official statistics
 
-### 02. AI News Fact Verification System
-**Jun 2026 – Sep 2026 · LIKELION AI/NLP team project**
+I led a four-person team and designed a two-stage search across **107,138 KOSIS tables**. BGE-M3 finds relevant tables, then PostgreSQL checks the exact statistical item, category, and period. I evaluated [retrieval on unseen tables](https://github.com/jinsunghub/AI-News-Fact-Verification-System/blob/main/docs/EVALUATION.md) separately from end-to-end article processing.
 
-AI fact-verification service that extracts numeric claims from news articles, resolves them to official KOSIS table/ITEM/OBJ/period coordinates, and compares them with official values.
+### 04 · [Coastal Drowning Detection](https://github.com/jinsunghub/coastal-drowning-detection) — From tracking to alerts
 
-- Owned KOSIS Open API integration, metadata retrieval, coordinate resolution, verification pipeline design, and evaluation assets
-- Separated semantic table retrieval from exact relational coordinate lookup to reduce unsupported automatic judgments
-- Indexed **107,138 KOSIS tables** and built PostgreSQL/SQLite-backed metadata and API-cache workflows
-- Evaluated development, table-disjoint blind, and locked URL service scenarios separately to avoid overstating generalization
-- Final locked URL50 service QA completed **50/50 article jobs successfully** with a conservative evidence-selection policy
-- **Stack:** Python, FastAPI, PostgreSQL, SQLite, BGE-M3, HCX, KOSIS Open API, Pandas
-- **Repository:** [jinsunghub/AI-News-Fact-Verification-System](https://github.com/jinsunghub/AI-News-Fact-Verification-System)
+In one clip, two configurations detected the same swimmer in **63 of 89 annotated frames**. Only one flagged that swimmer for review. I traced where the other configuration lost the swimmer and compared [alert outcomes across four clips](https://github.com/jinsunghub/coastal-drowning-detection/blob/main/docs/experiments.md).
 
----
+### 05 · SafeAlley — Explainable walking routes
 
-### 03. High-Performance Computing & Kernel Optimization
-**Independent systems research**
+I found that two apartment complexes with the same name could send a walker to the wrong destination. I tested map-based location selection and checked how the app compared lighting, crossings, and CCTV coverage along different routes. The team demonstrated SafeAlley at **K-Geo Festa 2026**.
 
-Performance-focused implementations and profiling experiments covering GPU kernels, CPU parallelism, cache behavior, and NUMA effects.
+### 06 · [LANEIGE Ranking Insight Agent](https://github.com/terrapin888/amore_ai_agent) — Product ranking analysis
 
-- Applied CUDA shared-memory tiling to GEMM and constant memory to convolution kernels, achieving approximately **1.4× speedup**
-- Optimized Softmax Regression inference with OpenMP dynamic scheduling, achieving **1.78× speedup**
-- Profiled L1/L2/LLC latency and remote NUMA memory access with Google Multichase
-- **Stack:** C++, CUDA, OpenMP, Linux, Google Multichase
-- **Repository:** [jinsunghub/HPC-System-Optimization](https://github.com/jinsunghub/HPC-System-Optimization)
+For the Amorepacific AI Innovation Challenge, I worked on the team’s FastAPI and LangChain backend. The agent finds similar products in ChromaDB and checks ranking history in SQLite to explain how their positions changed over time.
 
----
+### 07 · Rocket.Chat AI Assistant — Internal reporting
 
-### 04. LANEIGE Ranking Insight Agent
-**Amorepacific AI Innovation Challenge 2026**
+I designed and tested a review step for reports drafted by a local Gemma model. Authors can correct the task status and progress in a private chat before the assistant saves the report and posts it to the team channel.
 
-Agentic backend for collecting and analyzing global beauty-product ranking signals.
+## Background
 
-- Designed a FastAPI/LangChain workflow with nine domain tools
-- Combined ChromaDB vector retrieval with relational lookup for grounded product analysis
-- Implemented asynchronous Amazon PA-API collection for non-blocking data ingestion
-- **Stack:** Python, FastAPI, LangChain, RAG, ChromaDB, SQLite, Amazon PA-API
-- **Repository:** [terrapin888/amore_ai_agent](https://github.com/terrapin888/amore_ai_agent)
+- **LTmetric** · AI Development Intern · Language models and geospatial applications
+- **CAMe Lab, Inha University** · Undergraduate Researcher · Inference and memory systems
+- **Inha University** · Computer Science and Engineering
 
-## Technical Toolkit
-
-| Area | Technologies |
-|---|---|
-| AI / ML | Python, PyTorch, Transformers, BGE-M3, RAG, LangChain, SentencePiece |
-| Backend / Data | FastAPI, Flask, PostgreSQL, SQLite, MySQL, REST APIs |
-| Systems | C++, CUDA, OpenMP, Linux, Qualcomm QNN SDK |
-| Client | Tauri, React, Vite |
-| Engineering | Profiling, benchmarking, blind/holdout evaluation, reproducible experiment design |
-
-## 05. Foundations & Ongoing Development
-
-Alongside project delivery, I maintain implementation notes and experiments covering tokenizer training, RNN-based classification, Seq2Seq translation, Bahdanau attention, BLEU, and classification evaluation.
-
-- **Repository:** [jinsunghub/nlp-bootcamp](https://github.com/jinsunghub/nlp-bootcamp)
+**Tools I use** · Python, PyTorch, Transformers, OpenCV, FastAPI, PostgreSQL, Docker
