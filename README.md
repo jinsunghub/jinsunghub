@@ -1,3 +1,5 @@
+<p align="right"><strong>English</strong> &nbsp;|&nbsp; <a href="https://github.com/jinsunghub/jinsunghub/blob/main/README.ko.md">한국어</a></p>
+
 # Hi there, I'm Jinsung Kim · 김진성
 
 **AI Engineer · Computer Science and Engineering at Inha University**
