@@ -5,6 +5,7 @@
 I build and evaluate AI systems for Korean language understanding, retrieval and computer vision. I like tracing errors back to their source. When a walking app suggests the wrong route, did the model miss “avoid stairs,” or did the map pick the wrong apartment complex?
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jinsunghub?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/jinsunghub/)
 [![Projects](https://img.shields.io/badge/Featured_Projects-215C90?style=flat-square)](#featured-projects)
 [![Experience](https://img.shields.io/badge/Experience-086B61?style=flat-square)](#experience)
 [![Awards](https://img.shields.io/badge/Awards-8F5517?style=flat-square)](#awards--honors)
