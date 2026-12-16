@@ -66,16 +66,18 @@ I build and evaluate AI systems for Korean language understanding, retrieval and
 
 ### [Coastal Drowning Detection](https://github.com/jinsunghub/coastal-drowning-detection) — From swimmer detection to alerts
 
-*Computer vision proof of concept · [Synthetic demo](https://github.com/jinsunghub/coastal-drowning-detection/blob/main/scripts/demo.py)*
+*LTmetric · Three-person team · [v1.1.0 Release](https://github.com/jinsunghub/coastal-drowning-detection/releases/tag/v1.1.0) · [Synthetic demo](https://github.com/jinsunghub/coastal-drowning-detection/blob/main/scripts/demo.py)*
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![RF-DETR](https://img.shields.io/badge/RF--DETR-0066AA?style=flat-square)
 ![YOLO](https://img.shields.io/badge/YOLO-125DB2?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini-5469D4?style=flat-square&logo=googlegemini&logoColor=white)
 
-- Explored **25 model and inference configurations**. I compared the baseline and two alternatives at 8 fps, reviewing **118 alert candidates across four clips**.
-- Two configurations detected the swimmer in **63 of 89 annotated frames** in one clip. When I narrowed the analysis to the **1.5-second review window**, one had nine matching observations and the other had none. Only the first flagged the swimmer.
-- Kept the baseline because it retained both drowning alerts, with one false alarm across two normal clips. These four clips also informed model selection. [Experiment notes](https://github.com/jinsunghub/coastal-drowning-detection/blob/main/docs/experiments.md) · [Results](https://github.com/jinsunghub/coastal-drowning-detection/blob/main/docs/evaluation.csv)
+- Switched from YOLO26x + RF-DETR to C1 (RF-DETR Medium, FP32). Across four clips, processing time fell **58.7%** from 784.62s to 323.86s (1.88 FPS). C1 flagged **both rescue targets (2/2)** with no false alarms on the two control clips.
+- Cut processing time **21.5%** on 1080p footage by pruning tiles outside the water. Asynchronous ROI media generation and deeper prefetching saved **20.2%** on a 30s NSRI clip, with the same 54 candidates. I kept FP32 as the default because it ran faster than FP16 on the GTX 1660 Ti. [C1 benchmarks](https://github.com/jinsunghub/coastal-drowning-detection/blob/main/docs/c1.md)
+- Reviewed **68/68 candidates across 26 clips**. C1 raised alerts in **4/9 distress clips** and false alarms in **1/17 control, look-alike and wave clips**. [Regression results](https://github.com/jinsunghub/coastal-drowning-detection/blob/main/docs/regression.md)
+- Tested offline retracking with SSPNet and added an ActionScorer adapter for 2Dseq-tiny. [All 180 tests passed in CI](https://github.com/jinsunghub/coastal-drowning-detection/actions/workflows/ci.yml).
 
 ### [SafeAlley](https://github.com/jinsunghub/safealley) — Explainable walking routes
 
